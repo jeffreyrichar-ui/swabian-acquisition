@@ -1,5 +1,5 @@
 ---
-title: Idaho's capital gains deduction when you sell a business
+title: Idaho's capital gains deduction in a sale
 description: Idaho lets you deduct 60% of some capital gains. In a business sale
   it usually covers the real estate and little else. Here is what qualifies.
 pubDate: 2026-12-10
