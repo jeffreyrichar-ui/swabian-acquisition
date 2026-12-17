@@ -1,0 +1,38 @@
+---
+import Page from "@/layouts/Page.astro";
+import { entity, mailHref, phoneHref } from "@/lib/entity";
+
+// Jeff's public Microsoft Bookings page. Hours and lead times are set there.
+const bookingHref =
+  "https://bookings.cloud.microsoft/bookwithme/user/1f198bb339584db199798ef8ea5e0a38%40swabian.co?anonymous&ep=plink";
+---
+<Page pageKey="meet">
+  <p class="answer">To book a call with Jeff Richardson, choose an open time on his calendar. Calls are 15 or 30 minutes on weekday afternoons, Mountain time, and the calendar shows them in your own time zone. An invitation arrives by email as soon as you pick a slot.</p>
+
+  <p class="hero-actions">
+    <a class="cta" href={bookingHref} rel="noopener">Choose a time</a>
+    <a class="cta-ghost" href={phoneHref}>Call {entity.contact.telephone_display}</a>
+  </p>
+
+<h2>Which call should you pick?</h2>
+<ul>
+  <li><strong>15 minutes</strong> for a quick question, an introduction, or a first look at whether a business might fit.</li>
+  <li><strong>30 minutes</strong> for a first conversation about your business, or about a listing or client you represent.</li>
+</ul>
+
+<h2>What should you have ready?</h2>
+<p>Nothing. No documents and no financials. A sentence about the business and where it is located is plenty. If it looks like a fit and you want to keep going, I send a short confidentiality agreement before I ask for any numbers.</p>
+
+<h2>How does the call happen?</h2>
+<p>The invitation includes a Microsoft Teams link. If you would rather talk by phone, leave your number when you book and I will call you at the time you chose.</p>
+
+<h2>None of the times work?</h2>
+<p>The calendar only shows weekday afternoons. For an evening or a morning, call or write and we will find a time.</p>
+<p>
+  <a href={phoneHref}>{entity.contact.telephone_display}</a><br />
+  <a href={mailHref}>{entity.contact.email}</a>
+</p>
+
+<h2>Who is this for?</h2>
+<p>Owners of a Boise or Treasure Valley business, and the advisors and business brokers who work with them. If you would like to read first, start with <a href="/what-we-buy/">what I buy</a> or <a href="/process/">how a sale works</a>.</p>
+</Page>

@@ -118,6 +118,18 @@ export const PAGES = {
     footer: true,
     updated: "2026-08-18",
   },
+  meet: {
+    path: "/meet/",
+    title: "Book a call with Jeff Richardson",
+    navLabel: "Book a call",
+    description:
+      "Pick a time for a 15 or 30 minute call with Jeff Richardson of Swabian Acquisition in Boise. Weekday afternoons, Mountain time.",
+    h1: "Book a call",
+    schemaType: "ContactPage",
+    nav: false,
+    footer: true,
+    updated: "2026-12-17",
+  },
   "succession-index": {
     path: "/succession-index/",
     title: "Succession Index",
