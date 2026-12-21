@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-21",
+  "searchTool": "Claude web search, US results, about 15 to 20 results per query",
+  "visibility": [
+    { "query": "sell my business Boise", "position": null, "resultsSeen": 19, "top": ["murphybusiness.com", "morganandwestfield.com", "websiteclosers.com"] },
+    { "query": "who buys businesses in Boise Idaho", "position": null, "resultsSeen": 19, "top": ["bizbuysell.com", "morganandwestfield.com", "murphybusiness.com"] },
+    { "query": "sell business without a broker Idaho", "position": null, "resultsSeen": 19, "top": ["lcsc.edu", "ctacquisitions.com", "bizbuysell.com"] },
+    { "query": "business buyer Treasure Valley", "position": null, "resultsSeen": 19, "top": ["bizbuysell.com", "bizquest.com", "businessbroker.net"] },
+    { "query": "Idaho contractor license transfer when selling business", "position": null, "resultsSeen": 16, "top": ["dopl.idaho.gov", "regulations.justia.com", "adminrules.idaho.gov"] },
+    { "query": "how to sell a company in Idaho", "position": null, "resultsSeen": 14, "top": ["lcsc.edu", "businessattorneys.legalmatch.com", "dopl.idaho.gov"] },
+    { "query": "sell HVAC business Boise Idaho", "position": null, "resultsSeen": 20, "top": ["bizquest.com", "bizbuysell.com", "loopnet.ca"] },
+    { "query": "what is my business worth Boise Idaho", "position": null, "resultsSeen": 17, "top": ["idahobusinessreview.com", "sunbeltnetwork.com", "ctacquisitions.com"] }
+  ],
+  "mentions": [
+    { "domain": "github.com", "url": "https://github.com/jeffreyrichar-ui/swabian-acquisition", "evidence": "Public repository for this site, README names Swabian Acquisition, Inc. of Boise (checked directly, not seen in search)", "ownProfile": true }
+  ],
+  "notes": [
+    "swabian.co did not appear for any of the eight queries, same as last week.",
+    "ctacquisitions.com appears for five of the eight queries this week (four last week), with Boise, Idaho and Idaho HVAC pages.",
+    "None of the four mention searches returned a page naming Swabian Acquisition of Boise. The LinkedIn profile counted last week did not show up in search and could not be opened to check this week, so it is not counted. That is a measurement gap, not proof the profile changed.",
+    "The Idaho contractor licence query still returns only state pages. The published licence article is not in the results yet."
+  ]
+}
