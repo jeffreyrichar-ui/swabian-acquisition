@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-14",
+  "searchTool": "Claude web search, US results, about 15 to 20 results per query",
+  "visibility": [
+    { "query": "sell my business Boise", "position": null, "resultsSeen": 19, "top": ["murphybusiness.com", "morganandwestfield.com", "websiteclosers.com"] },
+    { "query": "who buys businesses in Boise Idaho", "position": null, "resultsSeen": 19, "top": ["bizbuysell.com", "morganandwestfield.com", "bizquest.com"] },
+    { "query": "sell business without a broker Idaho", "position": null, "resultsSeen": 18, "top": ["lcsc.edu", "ctacquisitions.com", "bizbuysell.com"] },
+    { "query": "business buyer Treasure Valley", "position": null, "resultsSeen": 18, "top": ["bizbuysell.com", "bizquest.com", "businessbroker.net"] },
+    { "query": "Idaho contractor license transfer when selling business", "position": null, "resultsSeen": 16, "top": ["dopl.idaho.gov", "regulations.justia.com", "adminrules.idaho.gov"] },
+    { "query": "how to sell a company in Idaho", "position": null, "resultsSeen": 13, "top": ["lcsc.edu", "dopl.idaho.gov", "businessattorneys.legalmatch.com"] },
+    { "query": "sell HVAC business Boise Idaho", "position": null, "resultsSeen": 19, "top": ["bizquest.com", "bizbuysell.com", "loopnet.ca"] },
+    { "query": "what is my business worth Boise Idaho", "position": null, "resultsSeen": 18, "top": ["idahobusinessreview.com", "sunbeltnetwork.com", "ctacquisitions.com"] }
+  ],
+  "mentions": [
+    { "domain": "linkedin.com", "url": "https://www.linkedin.com/in/jeffreyrichar/", "evidence": "Result titled Jeffrey Richardson, Swabian Acquisition", "ownProfile": true },
+    { "domain": "github.com", "url": "https://github.com/jeffreyrichar-ui/swabian-acquisition", "evidence": "Public repository for this site", "ownProfile": true }
+  ],
+  "notes": [
+    "swabian.co did not appear for any of the eight queries.",
+    "ctacquisitions.com, another buyer that markets direct to owners, appears for four of the eight queries with Boise and Idaho pages.",
+    "Both mentions found are profiles Jeff controls. No independent site was found naming Swabian Acquisition of Boise."
+  ]
+}

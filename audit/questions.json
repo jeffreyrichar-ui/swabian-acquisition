@@ -1,0 +1,17 @@
+{
+  "note": "Fixed list of questions a Boise or Idaho owner asks when selling. A question scores 1 when a published Insights article answers it in its title, description or headings, and 0.5 when it is only touched in the body of another page. Patterns are case insensitive regular expressions.",
+  "questions": [
+    { "id": "price", "question": "What does a Boise business sell for, and how is the price set?", "pattern": "valuation|what .{0,40}(sells? for|worth)|how the price|purchase price|multiple of" },
+    { "id": "timeline", "question": "How long does a sale take in Idaho?", "pattern": "how long|timeline|days to clos|weeks|months to" },
+    { "id": "asset-vs-stock", "question": "Asset sale or stock sale?", "pattern": "asset sale|stock sale|asset purchase|stock purchase" },
+    { "id": "idaho-tax", "question": "What Idaho taxes apply when I sell?", "pattern": "capital gains|tax commission|idaho (income )?tax|sales tax" },
+    { "id": "employees", "question": "What happens to my employees?", "pattern": "employees|staff|key people" },
+    { "id": "no-broker", "question": "Can I sell without a broker?", "pattern": "without a broker|no broker|broker commission" },
+    { "id": "licences", "question": "Which Idaho licences and permits do not transfer?", "pattern": "licen[cs]e|permit" },
+    { "id": "seller-notes", "question": "What are seller notes and earnouts?", "pattern": "seller note|earnout|earn-out|seller financ" },
+    { "id": "confidentiality", "question": "How is the sale kept confidential?", "pattern": "confidential" },
+    { "id": "who-buys", "question": "Who buys businesses in Boise and Idaho?", "pattern": "who buys|who is buying|kinds? of buyer|direct buyer" },
+    { "id": "role-after", "question": "What is my role after closing?", "pattern": "after clos|role after|transition|stay on" },
+    { "id": "what-asked", "question": "What will a buyer ask me for?", "pattern": "due diligence|what you are asked|financial statements|tax returns" }
+  ]
+}

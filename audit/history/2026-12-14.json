@@ -1,0 +1,304 @@
+{
+  "date": "2026-12-14",
+  "site": "https://swabian.co",
+  "total": 29.5,
+  "areas": {
+    "technical": {
+      "max": 20,
+      "score": 20
+    },
+    "content": {
+      "max": 30,
+      "score": 5.5
+    },
+    "visibility": {
+      "max": 30,
+      "score": 0
+    },
+    "mentions": {
+      "max": 20,
+      "score": 4
+    }
+  },
+  "weakest": "visibility",
+  "technical": {
+    "pagesChecked": 11,
+    "checks": [
+      {
+        "check": "Every sitemap URL returns 200",
+        "max": 5,
+        "score": 5
+      },
+      {
+        "check": "Exactly one h1",
+        "max": 2,
+        "score": 2
+      },
+      {
+        "check": "Title 10 to 65 characters",
+        "max": 2,
+        "score": 2
+      },
+      {
+        "check": "Description 70 to 160 characters",
+        "max": 2,
+        "score": 2
+      },
+      {
+        "check": "Canonical points at the page",
+        "max": 2,
+        "score": 2
+      },
+      {
+        "check": "JSON-LD parses",
+        "max": 2,
+        "score": 2
+      },
+      {
+        "check": "robots.txt reachable and names the sitemap",
+        "max": 1,
+        "score": 1
+      },
+      {
+        "check": "Sitemap index reachable",
+        "max": 1,
+        "score": 1
+      },
+      {
+        "check": "llms.txt reachable and lists every page",
+        "max": 3,
+        "score": 3
+      }
+    ],
+    "issues": []
+  },
+  "content": {
+    "checks": [
+      {
+        "check": "Published Insights articles",
+        "max": 10,
+        "score": 1
+      },
+      {
+        "check": "Days since the last article",
+        "max": 8,
+        "score": 0
+      },
+      {
+        "check": "Owner question coverage",
+        "max": 12,
+        "score": 4.5
+      }
+    ],
+    "articles": [
+      {
+        "url": "https://swabian.co/insights/idaho-trade-license-when-you-sell/",
+        "title": "Your Idaho contractor licence when you sell | Swabian Acquisition",
+        "published": "2026-08-18"
+      }
+    ],
+    "lastPublished": "2026-08-18",
+    "daysSince": 118,
+    "coverage": [
+      {
+        "id": "price",
+        "question": "What does a Boise business sell for, and how is the price set?",
+        "score": 0.5,
+        "article": null,
+        "page": "https://swabian.co/"
+      },
+      {
+        "id": "timeline",
+        "question": "How long does a sale take in Idaho?",
+        "score": 0.5,
+        "article": null,
+        "page": "https://swabian.co/"
+      },
+      {
+        "id": "asset-vs-stock",
+        "question": "Asset sale or stock sale?",
+        "score": 0,
+        "article": null,
+        "page": null
+      },
+      {
+        "id": "idaho-tax",
+        "question": "What Idaho taxes apply when I sell?",
+        "score": 0,
+        "article": null,
+        "page": null
+      },
+      {
+        "id": "employees",
+        "question": "What happens to my employees?",
+        "score": 0.5,
+        "article": null,
+        "page": "https://swabian.co/for-advisors/"
+      },
+      {
+        "id": "no-broker",
+        "question": "Can I sell without a broker?",
+        "score": 0.5,
+        "article": null,
+        "page": "https://swabian.co/"
+      },
+      {
+        "id": "licences",
+        "question": "Which Idaho licences and permits do not transfer?",
+        "score": 1,
+        "article": "https://swabian.co/insights/idaho-trade-license-when-you-sell/",
+        "page": null
+      },
+      {
+        "id": "seller-notes",
+        "question": "What are seller notes and earnouts?",
+        "score": 0,
+        "article": null,
+        "page": null
+      },
+      {
+        "id": "confidentiality",
+        "question": "How is the sale kept confidential?",
+        "score": 0.5,
+        "article": null,
+        "page": "https://swabian.co/"
+      },
+      {
+        "id": "who-buys",
+        "question": "Who buys businesses in Boise and Idaho?",
+        "score": 0,
+        "article": null,
+        "page": null
+      },
+      {
+        "id": "role-after",
+        "question": "What is my role after closing?",
+        "score": 0.5,
+        "article": null,
+        "page": "https://swabian.co/"
+      },
+      {
+        "id": "what-asked",
+        "question": "What will a buyer ask me for?",
+        "score": 0.5,
+        "article": null,
+        "page": "https://swabian.co/process/"
+      }
+    ]
+  },
+  "visibility": {
+    "tool": "Claude web search, US results, about 15 to 20 results per query",
+    "queries": [
+      {
+        "query": "sell my business Boise",
+        "position": null,
+        "score": 0,
+        "top": [
+          "murphybusiness.com",
+          "morganandwestfield.com",
+          "websiteclosers.com"
+        ],
+        "observed": true
+      },
+      {
+        "query": "who buys businesses in Boise Idaho",
+        "position": null,
+        "score": 0,
+        "top": [
+          "bizbuysell.com",
+          "morganandwestfield.com",
+          "bizquest.com"
+        ],
+        "observed": true
+      },
+      {
+        "query": "sell business without a broker Idaho",
+        "position": null,
+        "score": 0,
+        "top": [
+          "lcsc.edu",
+          "ctacquisitions.com",
+          "bizbuysell.com"
+        ],
+        "observed": true
+      },
+      {
+        "query": "business buyer Treasure Valley",
+        "position": null,
+        "score": 0,
+        "top": [
+          "bizbuysell.com",
+          "bizquest.com",
+          "businessbroker.net"
+        ],
+        "observed": true
+      },
+      {
+        "query": "Idaho contractor license transfer when selling business",
+        "position": null,
+        "score": 0,
+        "top": [
+          "dopl.idaho.gov",
+          "regulations.justia.com",
+          "adminrules.idaho.gov"
+        ],
+        "observed": true
+      },
+      {
+        "query": "how to sell a company in Idaho",
+        "position": null,
+        "score": 0,
+        "top": [
+          "lcsc.edu",
+          "dopl.idaho.gov",
+          "businessattorneys.legalmatch.com"
+        ],
+        "observed": true
+      },
+      {
+        "query": "sell HVAC business Boise Idaho",
+        "position": null,
+        "score": 0,
+        "top": [
+          "bizquest.com",
+          "bizbuysell.com",
+          "loopnet.ca"
+        ],
+        "observed": true
+      },
+      {
+        "query": "what is my business worth Boise Idaho",
+        "position": null,
+        "score": 0,
+        "top": [
+          "idahobusinessreview.com",
+          "sunbeltnetwork.com",
+          "ctacquisitions.com"
+        ],
+        "observed": true
+      }
+    ]
+  },
+  "mentions": {
+    "count": 2,
+    "sites": [
+      {
+        "domain": "linkedin.com",
+        "url": "https://www.linkedin.com/in/jeffreyrichar/",
+        "evidence": "Result titled Jeffrey Richardson, Swabian Acquisition",
+        "ownProfile": true
+      },
+      {
+        "domain": "github.com",
+        "url": "https://github.com/jeffreyrichar-ui/swabian-acquisition",
+        "evidence": "Public repository for this site",
+        "ownProfile": true
+      }
+    ]
+  },
+  "notes": [
+    "swabian.co did not appear for any of the eight queries.",
+    "ctacquisitions.com, another buyer that markets direct to owners, appears for four of the eight queries with Boise and Idaho pages.",
+    "Both mentions found are profiles Jeff controls. No independent site was found naming Swabian Acquisition of Boise."
+  ]
+}
