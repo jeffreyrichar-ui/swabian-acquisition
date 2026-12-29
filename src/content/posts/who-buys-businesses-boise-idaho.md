@@ -2,7 +2,7 @@
 title: Who buys businesses in Boise and Idaho?
 description: Five kinds of buyer purchase established companies in Boise and
   across Idaho. Here is who they are, how each one pays, and what each changes.
-pubDate: 2026-12-28
+pubDate: 2026-12-29
 cluster: seller
 tags:
 - buyers
