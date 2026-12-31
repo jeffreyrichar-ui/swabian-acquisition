@@ -96,6 +96,32 @@ export const PAGES = {
     updated: "2026-08-18",
     faq: "for-advisors",
   },
+  "sell-your-business-boise": {
+    path: "/sell-your-business-boise/",
+    title: "Sell your business in Boise",
+    navLabel: "Selling in Boise",
+    description:
+      "Three ways to sell a business in Boise: list with a broker, sell direct to a buyer, or sell to your employees. What each costs and how a direct sale works.",
+    h1: "How to sell your business in Boise",
+    schemaType: "WebPage",
+    nav: false,
+    footer: true,
+    updated: "2026-12-28",
+    faq: "sell-your-business-boise",
+  },
+  "sell-without-a-broker-idaho": {
+    path: "/sell-without-a-broker-idaho/",
+    title: "Sell without a broker in Idaho",
+    navLabel: "Without a broker",
+    description:
+      "You can sell an Idaho business without a broker. What a broker does, what you take on without one, and when a direct sale to a Boise buyer makes sense.",
+    h1: "Selling your Idaho business without a broker",
+    schemaType: "WebPage",
+    nav: false,
+    footer: true,
+    updated: "2026-12-28",
+    faq: "sell-without-a-broker-idaho",
+  },
   process: {
     path: "/process/",
     title: "Process",
