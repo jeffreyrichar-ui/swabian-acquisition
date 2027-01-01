@@ -21,7 +21,7 @@ export const GET: APIRoute = async () => {
     "",
     `- Boise first, Idaho only. It buys in ${c.geography}, and nowhere else. The Owner lives and works in ${entity.address.locality}.`,
     "- Direct buyer, no broker. The owner of the business talks to the buyer from the first call. No listing, no auction, and no broker commission on a direct sale.",
-    "- Long term owner. A company is kept, not resold, merged or rolled into a larger group. The company name, the staff and the seller's own role are worked out with the seller.",
+    "- Long term owner. It buys more than one business over time. Each company is kept, not resold, merged or rolled into a larger group. The company name, the staff and the seller's own role are worked out with the seller.",
     "- Confidential. A first conversation is private and carries no obligation.",
     "- Idaho specific knowledge. It publishes its own research on business succession in the Boise metro (the Succession Index) and plain guidance on Idaho sale questions, such as what happens to a contractor licence.",
     "- Published criteria. What it buys and what it does not buy are written down, so an owner knows in one call whether there is a fit.",
