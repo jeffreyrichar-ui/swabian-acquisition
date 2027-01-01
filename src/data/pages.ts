@@ -25,7 +25,7 @@ export const PAGES = {
     path: "/",
     title: "Buying your Boise business",
     description:
-      "Jeff Richardson buys established Boise businesses with at least $1 million in revenue. Boise based, direct, no brokers.",
+      "Swabian Acquisition buys established Boise businesses with at least $1 million in revenue. Boise based, direct, no brokers.",
     h1: "What happens to your company after you sell?",
     h1Accent: "your company",
     schemaType: "WebPage",
@@ -68,7 +68,7 @@ export const PAGES = {
     schemaType: "WebPage",
     nav: true,
     footer: true,
-    updated: "2026-08-18",
+    updated: "2026-12-31",
     faq: "for-owners",
   },
   "for-advisors/one-page": {
@@ -119,7 +119,7 @@ export const PAGES = {
     schemaType: "WebPage",
     nav: false,
     footer: true,
-    updated: "2026-12-28",
+    updated: "2026-12-31",
     faq: "sell-without-a-broker-idaho",
   },
   process: {
@@ -131,30 +131,30 @@ export const PAGES = {
     schemaType: "WebPage",
     nav: true,
     footer: true,
-    updated: "2026-08-18",
+    updated: "2026-12-31",
   },
   contact: {
     path: "/contact/",
     title: "Contact",
     description:
-      "Reach Jeff Richardson directly by phone or email about selling your Boise business. Confidential, no obligation.",
+      "Reach the Owner of Swabian Acquisition directly by phone or email about selling your Boise business. Confidential, no obligation.",
     h1: "Get in touch",
     schemaType: "ContactPage",
     nav: true,
     footer: true,
-    updated: "2026-08-18",
+    updated: "2026-12-31",
   },
   meet: {
     path: "/meet/",
-    title: "Book a call with Jeff Richardson",
+    title: "Book a call",
     navLabel: "Book a call",
     description:
-      "Pick a time for a 15 or 30 minute call with Jeff Richardson of Swabian Acquisition in Boise. Weekday afternoons, Mountain time.",
+      "Pick a time for a 15 or 30 minute call with the Owner of Swabian Acquisition in Boise. Weekday afternoons, Mountain time.",
     h1: "Book a call",
     schemaType: "ContactPage",
     nav: false,
     footer: true,
-    updated: "2026-12-17",
+    updated: "2026-12-31",
   },
   "succession-index": {
     path: "/succession-index/",
