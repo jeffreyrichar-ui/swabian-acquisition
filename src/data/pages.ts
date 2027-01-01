@@ -25,13 +25,13 @@ export const PAGES = {
     path: "/",
     title: "Buying your Boise business",
     description:
-      "Jeff Richardson buys an established Boise business with at least $1 million in revenue. Boise based, direct, no brokers.",
+      "Jeff Richardson buys established Boise businesses with at least $1 million in revenue. Boise based, direct, no brokers.",
     h1: "What happens to your company after you sell?",
     h1Accent: "your company",
     schemaType: "WebPage",
     nav: false,
     footer: false,
-    updated: "2026-08-18",
+    updated: "2026-12-31",
   },
   about: {
     path: "/about/",
@@ -43,7 +43,7 @@ export const PAGES = {
     schemaType: "AboutPage",
     nav: true,
     footer: true,
-    updated: "2026-08-18",
+    updated: "2026-12-31",
   },
   "what-we-buy": {
     path: "/what-we-buy/",
@@ -55,7 +55,7 @@ export const PAGES = {
     schemaType: "WebPage",
     nav: true,
     footer: true,
-    updated: "2026-08-18",
+    updated: "2026-12-31",
     faq: "what-we-buy",
   },
   "for-owners": {
@@ -93,7 +93,7 @@ export const PAGES = {
     schemaType: "WebPage",
     nav: true,
     footer: true,
-    updated: "2026-08-18",
+    updated: "2026-12-31",
     faq: "for-advisors",
   },
   "sell-your-business-boise": {
@@ -106,7 +106,7 @@ export const PAGES = {
     schemaType: "WebPage",
     nav: false,
     footer: true,
-    updated: "2026-12-28",
+    updated: "2026-12-31",
     faq: "sell-your-business-boise",
   },
   "sell-without-a-broker-idaho": {
